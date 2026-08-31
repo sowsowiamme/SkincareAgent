@@ -1,0 +1,21 @@
+agents:
+  ConsultationAgent:
+    allowed_skills:
+      - build_profile
+      - recommend_routine
+      - followup_question
+      - research_note
+  ProductAgent:
+    allowed_skills:
+      - product_match
+      - recommend_routine
+      - research_note
+  SafetyAgent:
+    allowed_skills:
+      - risk_assessment
+      - followup_question
+      - research_note
+
+output_rules:
+  require_disclaimer: true
+  require_escalation_warning_on_red_flag: true

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skin-ai-agent-thesis"
+version = "0.1.0"
+description = "Low-cost AI-powered skin analysis and conversational recommendation demo for aesthetic dermatology."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "MSc Internship Project" }
+]
+dependencies = [
+  "streamlit>=1.35",
+  "pillow>=10.0",
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scikit-learn>=1.3",
+  "matplotlib>=3.7",
+  "torch>=2.1",
+  "torchvision>=0.16",
+  "transformers>=4.40",
+  "safetensors>=0.4"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+  "ruff>=0.5"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

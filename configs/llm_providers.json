@@ -1,0 +1,25 @@
+{
+  "default_provider": "openai",
+  "providers": {
+    "openai": {
+      "base_url": "https://api.openai.com/v1",
+      "default_model": "gpt-4o-mini",
+      "api_key_env": "SKIN_AI_OPENAI_API_KEY"
+    },
+    "openai_compatible": {
+      "base_url": "https://api.openai.com/v1",
+      "default_model": "gpt-4o-mini",
+      "api_key_env": "SKIN_AI_LLM_API_KEY"
+    },
+    "deepseek": {
+      "base_url": "https://api.deepseek.com/v1",
+      "default_model": "deepseek-chat",
+      "api_key_env": "SKIN_AI_DEEPSEEK_API_KEY"
+    },
+    "openrouter": {
+      "base_url": "https://openrouter.ai/api/v1",
+      "default_model": "openai/gpt-4o-mini",
+      "api_key_env": "SKIN_AI_OPENROUTER_API_KEY"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+.DS_Store
+.cursor/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+models/
+data/raw/
+data/processed/
+data/memory/
+reports/figures/
+reports/paper.md
